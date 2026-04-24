@@ -1,0 +1,152 @@
+* {
+  box-sizing: border-box;
+}
+
+html, body {
+  margin: 0;
+  padding: 0;
+  background: #000;
+  overflow-x: hidden;
+  font-family: sans-serif;
+  color: #222;
+  width: 100%;
+  max-width: 100%;
+}
+
+/* CONTENEDOR CENTRADO */
+
+.contenedor {
+  width: 100%;           
+  max-width: 1200px;      
+  margin: 0 auto;
+  padding: 0 20px;       
+}
+
+/* SECCIONES GENERALES */
+
+.seccion {
+  width: 100%;
+  padding: 80px 0;
+}
+
+/* Colores de fondo según la imagen */
+.seccion-1 { background: #F5EEF5; }
+.seccion-2 { background: #FAF5F3; }
+.seccion-3 { background: #F2F9F8; }
+.seccion-4 { background: #000; color: #fff; }
+
+/* DISEÑO DE COLUMNAS */
+
+.dos-columnas {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 40px;
+  width: 50%;
+}
+
+.invertir {
+  flex-direction: row-reverse;
+}
+
+/* TEXTO E IMÁGENES */
+
+.texto h2 {
+  margin: 0 0 10px;
+}
+
+.texto p {
+  margin: 0 0 5px;
+}
+
+.imagen img {
+  width: 100%;          
+  max-width: 380px;     
+  border-radius: 12px;
+  display: block;       
+}
+
+/* FOOTER */
+
+.footer-superior {
+  text-align: center;
+  padding-bottom: 40px;
+}
+
+.footer-grid {
+  display: flex;
+  justify-content: space-between;
+  gap: 40px;
+  flex-wrap: wrap; /* evita desbordes */
+}
+
+.columna h3 {
+  margin-bottom: 10px;
+}
+
+.columna p {
+  margin: 6px 0;
+  opacity: 0.8;
+}
+
+.seccion-3{
+  padding-top: 0%;
+  padding-bottom: 0%;
+}
+
+.seccion-3 .contenedor {
+  margin-bottom: 80px;
+}
+/* MEDIA QUERY — VERSIÓN MÓVIL */
+
+@media (max-width: 768px) {
+
+  .seccion-3{
+  padding-top: 0%;
+  padding-bottom: 0%;
+}
+
+  /* Más espacio entre texto e imagen */
+  .texto {
+    margin-bottom: 30px;
+  }
+
+  /* Asegurar separación entre imágenes */
+  .imagen img {
+    margin-top: 20px;
+    margin-bottom: 20px;
+  }
+  
+  .contenedor {
+    width: 90%;
+    padding: 0;
+  }
+
+  .seccion-1 h1,
+  .seccion-1 h2 {
+    text-align: center;
+  }
+
+  .dos-columnas,
+  .invertir {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .imagen img {
+    width: 70%;
+    max-width: 320px;
+    margin: 0 auto;
+  }
+
+  .texto {
+    text-align: center;
+  }
+
+  .footer-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 30px;
+    text-align: center;
+  }
+}
